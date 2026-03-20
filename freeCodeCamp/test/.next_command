@@ -294,3 +294,6 @@ mv --recursive website-boilerplate toms-website
 cp --recursive website-boilerplate toms-website
 ls --color=auto
 find toms-website
+find
+find website-boilerplagte
+find website-boilerplate
