@@ -144,3 +144,8 @@ __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 ls --color=auto
 cd website
 touch header.png
+touch footer.png
+ls --color=auto
+rm -rf footer.png
+ls --color=auto
+touch footer.jpeg
