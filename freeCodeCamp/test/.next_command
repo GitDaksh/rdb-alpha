@@ -292,3 +292,4 @@ ls --color=auto
 mv -r website-boilerplate toms-website
 mv --recursive website-boilerplate toms-website
 cp --recursive website-boilerplate toms-website
+ls --color=auto
