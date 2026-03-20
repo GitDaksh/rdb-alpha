@@ -261,3 +261,4 @@ rm --help
 ls --color=auto
 remove -r fonts
 rm -r fonts
+ls --color=auto
