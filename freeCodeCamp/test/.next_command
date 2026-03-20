@@ -74,3 +74,4 @@ pwd
 more /
 ls --color=auto
 more index.js
+cd ..
